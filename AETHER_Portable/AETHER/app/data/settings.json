@@ -1,0 +1,31 @@
+{
+  "theme": "purple",
+  "transparency": 0.25,
+  "show_scanlines": true,
+  "voice_gender": "male",
+  "intro_enabled": true,
+  "intro_line": "Welcome back, sir. All systems online and at your service.",
+  "user_title": "sir",
+  "auto_listen": false,
+  "wake_words": [
+    "hey aether",
+    "aether",
+    "awake",
+    "wake up"
+  ],
+  "sounds_master": false,
+  "sounds_enabled": {
+    "wake": true,
+    "reply": true,
+    "error": true,
+    "startup": false,
+    "protocol": true,
+    "listen": true,
+    "send": true,
+    "notify": true
+  },
+  "screenshot_folder": "",
+  "screenshot_hide_aether": true,
+  "screenshot_delay": 0.4,
+  "ai_model": "qwen2.5:3b"
+}

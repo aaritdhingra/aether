@@ -1,0 +1,15 @@
+portable_build/
+installer_output/
+build_nuitka/
+dist/
+build/
+test_extract/
+__pycache__/
+*.pyc
+data/sounds/
+data/screenshots/
+aether_source.zip
+AETHER_Portable.zip
+aether_debug.log
+.vscode/
+Thumbs.db

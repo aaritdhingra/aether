@@ -1,0 +1,115 @@
+[
+  {
+    "name": "YouTube",
+    "enabled": true,
+    "triggers": {
+      "voice": [
+        "youtube",
+        "open youtube",
+        "yt"
+      ],
+      "startup": false,
+      "hotkey": "",
+      "schedule": ""
+    },
+    "actions": [
+      {
+        "type": "web",
+        "value": "https://www.youtube.com"
+      }
+    ]
+  },
+  {
+    "name": "WhatsApp Web",
+    "enabled": true,
+    "triggers": {
+      "voice": [
+        "whatsapp",
+        "open whatsapp"
+      ],
+      "startup": false,
+      "hotkey": "",
+      "schedule": ""
+    },
+    "actions": [
+      {
+        "type": "web",
+        "value": "https://web.whatsapp.com"
+      }
+    ]
+  },
+  {
+    "name": "Notepad",
+    "enabled": true,
+    "triggers": {
+      "voice": [
+        "notepad",
+        "open notepad"
+      ],
+      "startup": false,
+      "hotkey": "",
+      "schedule": ""
+    },
+    "actions": [
+      {
+        "type": "app",
+        "value": "notepad.exe"
+      }
+    ]
+  },
+  {
+    "name": "Chrome",
+    "enabled": true,
+    "triggers": {
+      "voice": [
+        "chrome",
+        "open chrome",
+        "browser"
+      ],
+      "startup": false,
+      "hotkey": "",
+      "schedule": ""
+    },
+    "actions": [
+      {
+        "type": "app",
+        "value": "chrome.exe"
+      }
+    ]
+  },
+  {
+    "name": "Morning Routine",
+    "enabled": false,
+    "triggers": {
+      "voice": [
+        "morning routine",
+        "good morning"
+      ],
+      "startup": false,
+      "hotkey": "",
+      "schedule": "09:00"
+    },
+    "actions": [
+      {
+        "type": "speak",
+        "value": "Good morning sir. Loading your apps now."
+      },
+      {
+        "type": "wait",
+        "value": "2"
+      },
+      {
+        "type": "web",
+        "value": "https://gmail.com"
+      },
+      {
+        "type": "wait",
+        "value": "1"
+      },
+      {
+        "type": "web",
+        "value": "https://calendar.google.com"
+      }
+    ]
+  }
+]

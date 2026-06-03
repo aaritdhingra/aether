@@ -1,0 +1,6 @@
+PyQt6
+ollama
+SpeechRecognition
+pyttsx3
+psutil
+GPUtil
